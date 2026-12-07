@@ -2,7 +2,7 @@
   "name": "timple",
   "package": "timple",
   "version": "1.0.0",
-  "title": "مكتبة timple — مكتبة timple للغة APL للغة APL",
+  "title": "مكتبة timple للغة APL",
   "description": "مكتبة timple للغة APL. كلمات عربية للغة APL تلف حزمة timple.",
   "entry": "timple_funcs.py",
   "license": "PSF-2.0",
